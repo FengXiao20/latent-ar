@@ -1,5 +1,7 @@
 # LATENT-AR —— 隐空间自回归（正路主线）
 
+![JEPA](https://img.shields.io/badge/Tag-JEPA-blue) ![Latent-Space-Prediction](https://img.shields.io/badge/Tag-Latent--Space--Prediction-blueviolet) ![CPU--Training](https://img.shields.io/badge/Tag-CPU--Training-green) ![AI--Alignment](https://img.shields.io/badge/Tag-AI--Alignment-orange) ![Mixture--of--Vector--Experts](https://img.shields.io/badge/Tag-Mixture--of--Vector--Experts-red)
+
 冻结 JEPA encoder 的表征空间里做自回归：模型读 32 步 latent 窗口，预测下一个
 span 落在 17k 类文本库 E 的哪一条。这是风小体系里"生成"能力的地基。
 
